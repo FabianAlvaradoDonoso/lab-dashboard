@@ -1,0 +1,25 @@
+# Dependencies
+node_modules
+.pnpm-store
+
+# Build outputs
+.next
+out
+build
+dist
+
+# Env files
+.env
+.env.*
+
+# Misc
+*.log
+.DS_Store
+.vercel
+.turbo
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+
+# Generated files
+next-env.d.ts
